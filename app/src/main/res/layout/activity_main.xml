@@ -66,5 +66,15 @@
                 app:layout_constraintTop_toBottomOf="@+id/imageView2" />
         </androidx.constraintlayout.widget.ConstraintLayout>
 
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/clickLayout"
+            android:layout_width="match_parent"
+            android:layout_height="40dp"
+            android:background="@color/main"
+            android:text="@string/next"
+            android:textAlignment="center"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:typeface="normal" />
     </LinearLayout>
 </androidx.constraintlayout.widget.ConstraintLayout>
